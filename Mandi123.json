@@ -1,0 +1,14 @@
+{
+  "scheme": "DES-CBC-PBKDF2",
+  "salt": "JnhyhI6RZnx7drbkj3h8dg==",
+  "iv": "FAybx87Dwak=",
+  "ciphertext": "8Np8/Ga7MguvwtXME/NvkOT3zOU3FoEP19y7mNU7ga5uWbjx5fCHjg1lvtWHFb+kCpoQjJ+8vNsiQh6CUf+BSBMknZdb0SzC3ivbarpyT7w=",
+  "kdf": {
+    "name": "PBKDF2-HMAC-SHA256",
+    "iterations": 200000,
+    "dkLen": 8
+  },
+  "meta": {
+    "encoding": "utf-8"
+  }
+}

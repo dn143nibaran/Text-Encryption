@@ -1,0 +1,11 @@
+{
+  "scheme": "RSA-OAEP + AES-GCM",
+  "enc_key": "yZi7yWrg4XWOndiLhj1xsxy3ZqeLLtD4R1CT3ChKtoHzr2XF/ywbZDTCm/aD8Sph3UQmdF9m2EGgdl4f/Iq95EwXXSDXlye28y0+hrX9Ouffg1rvYUgiirwMNwgHjxN19pc6eXAHlcak1wp6W63eN91R9lcVktlOL8UvfpzG6dL81VpZcVGZ1Tjl+2Ixqt+OQ3WiWzxgkck0+5ECqENGTL+43CWZce3sHm2UMYTY8XdohRyAukDcuVskRQnoD6Czp0xnkbW7B0rS6RmiqDEn6jF2bFgfN/1+2iD1wDU4Ii3yQzYURtnVPQNMfwIgvWYLHpeLtHV9NxYicS6cyhIQxw==",
+  "nonce": "9MseYfKsUr5RzbCeW5qQGQ==",
+  "tag": "nQk497hfyGYzSITgF4+Mbg==",
+  "ciphertext": "ekpui2feFR3Zz/wgAoxzjc3NxoRKUOcrzQil4xCP4c6MVYE5tIOUymg9TynhFEMLjXBgqJjxDt8wPBLjm2SSzZQhjnjQ8zjWPc8WI8Lf",
+  "meta": {
+    "encoding": "utf-8",
+    "rsa_bits": 2048
+  }
+}

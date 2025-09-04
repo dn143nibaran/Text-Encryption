@@ -1,0 +1,14 @@
+{
+  "scheme": "AES-CBC-PBKDF2",
+  "salt": "2ryAQjwe0BDaMscJgpVDbA==",
+  "iv": "jr0I3daKMmjXWO2GkZlJvQ==",
+  "ciphertext": "wU28/PO3KLXmxGdjO/We7t1hfX6Tbo428OlLkU0ZNvA6rU8vKQ9wEb2XWGTmBnxRR9SpO8QBowmU7pNZj4cy9WyfUSBNLfFmzPM28PJoZopKonHez2c30MhUbTJyX76rncVCCSHYxyBxwAWaDAkC0Q==",
+  "kdf": {
+    "name": "PBKDF2-HMAC-SHA256",
+    "iterations": 200000,
+    "dkLen": 32
+  },
+  "meta": {
+    "encoding": "utf-8"
+  }
+}
